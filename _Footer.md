@@ -1,0 +1,1 @@
+_Tak vpred priatelia, iba klobása má byť dlhá a nie reči_
