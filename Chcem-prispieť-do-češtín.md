@@ -1,5 +1,3 @@
-# Chcem prispieť do češtín
-
 Základné technické požiadavky (nepovinné, ale odporúčané):
 1. Stiahnuť a nainštalovať vscode https://code.visualstudio.com/
 2. Vytvoriť dummy mód.
