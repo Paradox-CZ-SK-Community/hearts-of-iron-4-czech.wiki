@@ -1,0 +1,1 @@
+Vitaj vo wiki prekladu Hearts of Iron 4
